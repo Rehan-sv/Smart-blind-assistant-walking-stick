@@ -14,7 +14,7 @@ int SOS_BUTTON = 23;
 const char* WIFI_SSID = "Wokwi-GUEST";
 const char* WIFI_PASS = "";
 
-const char* BOT_TOKEN = "8530480384:AAHuloGGdrOCX42S6Hwrh85F37Pgq9o3B_s";  // <-- YOUR TOKEN
+const char* BOT_TOKEN = "YOUR_BOT_TOKEN";  // <-- YOUR TOKEN
 const char* CHAT_ID   = "1911766325";                                      // <-- YOUR CHAT ID
 
 // ---------------- SETUP ----------------
