@@ -15,7 +15,7 @@ const char* WIFI_SSID = "Wokwi-GUEST";
 const char* WIFI_PASS = "";
 
 const char* BOT_TOKEN = "YOUR_BOT_TOKEN";  // <-- YOUR TOKEN
-const char* CHAT_ID   = "1911766325";                                      // <-- YOUR CHAT ID
+const char* CHAT_ID   = "YOUR_CHAT_ID";                                      // <-- YOUR CHAT ID
 
 // ---------------- SETUP ----------------
 void setup() {
